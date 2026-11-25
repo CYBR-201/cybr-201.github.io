@@ -44,11 +44,12 @@
 
           <!-- - First name or nickname (text, 2 to 30 letters) -->
           <p>Please enter your first name or a nickname.<br>
-          It can be from 2 to 30 letters.</p>
+          It can be from 2 to 30 letters. Spaces, hyphens and apostrophes are OK.</p>
             <div>
               <label for="name">Name:</label>
               <input type="text" id="name" name="name" placeholder="e.g. Shayaan"
-              required minlength="2" maxlength="30" pattern="[A-Za-z]{2,30}">
+              required minlength="2" maxlength="30" pattern="[A-Za-z][A-Za-z' \-]{1,29}"
+              title="2 to 30 letters. Spaces, hyphens and apostrophes are OK.">
             </div>
 
             <br>
@@ -195,6 +196,7 @@
       <!-- Score and tips (Feature 3 in script.js) -->
       <div id="results" hidden>
         <h2 id="results-title"></h2>
+        <p id="results-summary"></p>
         <ul id="results-tips"></ul>
       </div>
     </section>
