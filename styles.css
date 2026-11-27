@@ -17,3 +17,16 @@ main {
   flex-direction: column;
   gap: 20px;
 }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  position: static;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #000;
+  color: #fff;
+}
