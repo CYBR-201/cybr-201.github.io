@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <header>
     <a href="index.html">Privacy &amp; Security Checkup</a>
     <nav aria-label="Main">
@@ -18,41 +20,83 @@
     </nav>
   </header>
 
-  <main>
-    <section>
+  <main id="main-content">
+    <section class="card card-purple center">
       <h1>Background: how-to's and tips</h1>
-      <p>TODO: one sentence saying each topic below matches a quiz question.</p>
-      <!-- TODO: turn each topic into a show/hide section, same pattern as the Welcome page guidelines -->
+      <p>Each topic below matches a question in the <a href="quiz.html">quiz</a>. Select a topic to see why it matters and three steps to fix it.</p>
     </section>
 
-    <section>
-      <h2>Passwords</h2>
-      <p>TODO: why it matters and three steps to fix it.</p>
+    <!-- Each topic uses the same show/hide button as the Welcome page -->
+    <section class="card topic">
+      <h2><button type="button" class="toggle" aria-expanded="false" aria-controls="topic-passwords">Passwords</button></h2>
+      <div id="topic-passwords" hidden>
+        <p>When one site leaks your password, attackers try the same email and password on other sites. If you reuse it, one leak can open many accounts.</p>
+        <ul>
+          <li>Use a different password for every account, starting with your school email and bank.</li>
+          <li>Make passwords long. Four or more random words are easier to remember and harder to guess than a short mix of symbols.</li>
+          <li>Use a password manager, such as the one built into your phone or browser, to create and remember them.</li>
+        </ul>
+      </div>
     </section>
 
-    <section>
-      <h2>Two-factor authentication</h2>
-      <p>TODO: why it matters and three steps to fix it.</p>
+    <section class="card topic">
+      <h2><button type="button" class="toggle" aria-expanded="false" aria-controls="topic-mfa">Two-factor authentication</button></h2>
+      <div id="topic-mfa" hidden>
+        <p>Two-factor authentication (2FA) asks for a second step after your password, like a code from an app or a tap on your phone. Someone who steals your password still can't get in without that second step.</p>
+        <ul>
+          <li>Turn it on for your school email first, then your bank, main email and social media.</li>
+          <li>An authenticator app is safer than text-message codes, but text codes are much better than nothing.</li>
+          <li>Never share a 2FA code with anyone who calls or messages you asking for it.</li>
+        </ul>
+      </div>
     </section>
 
-    <section>
-      <h2>Updates</h2>
-      <p>TODO: why it matters and three steps to fix it.</p>
+    <section class="card topic">
+      <h2><button type="button" class="toggle" aria-expanded="false" aria-controls="topic-updates">Updates</button></h2>
+      <div id="topic-updates" hidden>
+        <p>Updates fix security holes that attackers already know about, so an out-of-date phone or laptop is one of the easiest ways in.</p>
+        <ul>
+          <li>Turn on automatic updates for your phone, laptop and browser.</li>
+          <li>Restart when asked. Many updates don't finish until you do.</li>
+          <li>Update your apps too, not only the operating system.</li>
+        </ul>
+      </div>
     </section>
 
-    <section>
-      <h2>Screen locks</h2>
-      <p>TODO: why it matters and three steps to fix it.</p>
+    <section class="card topic">
+      <h2><button type="button" class="toggle" aria-expanded="false" aria-controls="topic-lock">Screen locks</button></h2>
+      <div id="topic-lock" hidden>
+        <p>If your phone is lost or stolen, the screen lock is what stops someone from opening your email, photos and banking apps.</p>
+        <ul>
+          <li>Use a PIN of at least six digits, or a fingerprint or face unlock with a PIN as backup.</li>
+          <li>Set the screen to lock automatically after a minute or two.</li>
+          <li>Turn on your phone's find-my-device feature so you can locate or erase it if it goes missing.</li>
+        </ul>
+      </div>
     </section>
 
-    <section>
-      <h2>Social media privacy</h2>
-      <p>TODO: why it matters and three steps to fix it.</p>
+    <section class="card topic">
+      <h2><button type="button" class="toggle" aria-expanded="false" aria-controls="topic-social">Social media privacy</button></h2>
+      <div id="topic-social" hidden>
+        <p>A public profile can show strangers your name, school, friends and where you spend time. Scammers use those details to write convincing phishing messages and to guess answers to security questions.</p>
+        <ul>
+          <li>Set your profiles to private or friends only.</li>
+          <li>Turn off location tagging on posts and photos.</li>
+          <li>Think twice before posting your birthday, hometown or pet's name, since these often answer security questions.</li>
+        </ul>
+      </div>
     </section>
 
-    <section>
-      <h2>Backups</h2>
-      <p>TODO: why it matters and three steps to fix it.</p>
+    <section class="card topic">
+      <h2><button type="button" class="toggle" aria-expanded="false" aria-controls="topic-backups">Backups</button></h2>
+      <div id="topic-backups" hidden>
+        <p>Ransomware, a broken laptop or a lost phone can wipe out coursework and photos. With a backup, you can get them back.</p>
+        <ul>
+          <li>Turn on automatic cloud backup for your phone.</li>
+          <li>Keep coursework in a cloud folder such as OneDrive or Google Drive, or copy it to an external drive.</li>
+          <li>Once a semester, check that you can open a file from your backup.</li>
+        </ul>
+      </div>
     </section>
   </main>
 
