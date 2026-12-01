@@ -13,7 +13,8 @@ Live site: https://cybr-201.github.io/
 | `quiz.html` | The questionnaire form, progress counter and results |
 | `background.html` | How-to's and cyber hygiene tips for each quiz topic |
 
-`styles.css` is the shared stylesheet (no styling yet) and `script.js` is the shared script.
+`styles.css` is the shared stylesheet and `script.js` is the shared script. `Cursor.svg` is the custom
+shield cursor and `Privacy and Security.png` is the Welcome page image.
 
 ## JavaScript features (script.js)
 
@@ -32,9 +33,10 @@ Live site: https://cybr-201.github.io/
 
 | Team member | What they worked on |
 | --- | --- |
-| Name | |
-| Name | |
-| Name | |
+| Shayaan Khaliq | JavaScript |
+| Antonio Rivera | HTML |
+| Noor Faheem + Kushma Panchal | CSS |
+| Jemel Alston | Accessibility validation |
 
 ## References
 

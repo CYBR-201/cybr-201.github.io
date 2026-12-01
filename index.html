@@ -8,6 +8,7 @@
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <header>
     <a href="index.html">Privacy &amp; Security Checkup</a>
     <nav aria-label="Main">
@@ -20,37 +21,47 @@
   </header>
 
   <main id="main-content">
-    <section>
+    <section class="card card-purple center">
       <h1>Privacy &amp; Security Checkup</h1>
-      <p>TODO: One or two sentences on what the site does and who it's for.</p>
-      <p><a href="quiz.html">Start the checkup</a></p>
-      <img src="Privacy and Security.png" alt="Lock icon with password asterisks above the text Privacy & Safety: We protect ourselves and others online.">
+      <p>How well are you protecting your accounts, devices and personal information? This short checkup is for college students. Answer six questions about your everyday habits and get a score out of 100, plus tips for anything that needs work.</p>
+      <p><a href="quiz.html" class="button-link">Start the checkup</a></p>
+      <img src="Privacy and Security.png" class="welcome-image" alt="Lock icon with password asterisks above the text Privacy &amp; Safety: We protect ourselves and others online.">
     </section>
 
-    <section>
+    <section class="card card-pink center">
       <h2>How to use this site</h2>
-      <p>TODO: Three steps:</p>
-      <ol>
+      <p>The checkup takes about two minutes.</p>
+      <ol class="steps">
         <li>Take the quiz.</li>
-        <li>Read your results.</li>
-        <li>Learn the fixes on the Background page.</li>
+        <li>Read your score and tips.</li>
+        <li>Learn how to fix each habit on the Background page.</li>
       </ol>
     </section>
 
-    <section>
+    <section class="card card-green">
       <h2>Guidelines</h2>
-      <p>TODO: Show/Hide guidelines (Feature 1 in script.js).</p>
-      <!--
-        Each guideline is a button with class "toggle" plus the panel it opens. Example:
+      <p>Select a question to show or hide its answer.</p>
 
-        <h3><button type="button" class="toggle" aria-expanded="false" aria-controls="guide-1">Where do my answers go?</button></h3>
-        <div id="guide-1" hidden>
-          <p>Answer goes here.</p>
-        </div>
+      <!-- Show/hide: each button opens the div named in its aria-controls -->
+      <h3><button type="button" class="toggle" aria-expanded="false" aria-controls="guide-1">Who is this site for?</button></h3>
+      <div id="guide-1" hidden>
+        <p>College students, and anyone else who wants a quick check of their everyday privacy and security habits. You don't need any technical background.</p>
+      </div>
 
-        Planned questions: Who is this site for? Where do my answers go?
-        How is my score calculated? What should I avoid typing?
-      -->
+      <h3><button type="button" class="toggle" aria-expanded="false" aria-controls="guide-2">Where do my answers go?</button></h3>
+      <div id="guide-2" hidden>
+        <p>Nowhere. The quiz runs in your browser. Your answers aren't sent to a server or saved, and they're gone when you leave or refresh the page.</p>
+      </div>
+
+      <h3><button type="button" class="toggle" aria-expanded="false" aria-controls="guide-3">How is my score calculated?</button></h3>
+      <div id="guide-3" hidden>
+        <p>Each of the six questions is worth 15 or 20 points, for 100 in total, and safer habits earn more points. A score of 80 or more is strong, 50 to 79 is getting there, and under 50 needs work.</p>
+      </div>
+
+      <h3><button type="button" class="toggle" aria-expanded="false" aria-controls="guide-4">What should I avoid typing?</button></h3>
+      <div id="guide-4" hidden>
+        <p>The quiz never asks for a password, and you should never type one into any quiz or survey. The only thing you type here is a first name or nickname.</p>
+      </div>
     </section>
   </main>
 
