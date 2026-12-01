@@ -563,3 +563,20 @@ button.toggle:focus-visible {
     transform: none;
   }
 }
+
+body {
+  cursor: url("cursor.svg") 3 2, auto;
+}
+
+a,
+button,
+button.toggle,
+label {
+  cursor: url("cursor.svg") 3 2, pointer;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  cursor: text;
+}
