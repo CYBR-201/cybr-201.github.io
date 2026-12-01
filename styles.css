@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap');
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -278,50 +280,286 @@ button.toggle {
     width: 85%;
     padding: 20px;
   }
+  @media (max-width: 600px) {
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+}
 
   h1 {
     font-size: 28px;
   }
 }
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
 
-main {
-  max-width: 850px;
-  margin: 40px auto;
-  padding: 0 20px;
+  nav ul {
+    justify-content: center;
+  }
 }
 
-main > section {
+.home-page main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.home-page main section {
+  width: 100%;
+  max-width: 760px;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 6px 20px rgba(80, 55, 100, 0.10);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.home-page main section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(80, 55, 100, 0.15);
+}
+
+.home-page main section h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.home-page main section p {
+  max-width: 620px;
+  margin: 12px auto;
+}
+
+.home-page main a[href="quiz.html"] {
+  font-weight: 800;
+  padding: 14px 30px;
+  box-shadow: 0 4px 12px rgba(90, 55, 120, 0.18);
+  transition: transform 0.2s ease,
+              background-color 0.2s ease;
+}
+
+.home-page main a[href="quiz.html"]:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .home-page main section {
+    padding: 22px;
+    border-radius: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page main section,
+  .home-page main a[href="quiz.html"] {
+    transition: none;
+    transform: none;
+  }
+}
+
+#progress-text {
+  background-color: #f9deeb;
+  color: #59416f;
+  padding: 18px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 800;
+  box-shadow: 0 3px 10px rgba(80, 55, 100, 0.07);
+}
+
+
+#checkup-form {
+  background-color: white;
   padding: 30px;
-  margin-bottom: 35px;
-  border-radius: 20px;
-  text-align: center;
-  border: 2px solid #e5ddec;
+  border-radius: 22px;
+  box-shadow: 0 6px 20px rgba(80, 55, 100, 0.10);
 }
 
-main > section:nth-child(1) {
+#checkup-form fieldset {
+  background-color: #fcfaff;
+  border: 2px solid #e5ddec;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 22px 0;
+}
+
+  color: #59416f;
+  font-size: 18px;
+  font-weight: 800;
+  padding: 0 8px;
+}
+
+#checkup-form fieldset div {
+  margin: 12px 0;
+}
+
+#checkup-form label {
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+#checkup-form input[type="text"],
+#checkup-form select {
+  padding: 12px;
+  border: 2px solid #c8b8d8;
+  border-radius: 10px;
+  background-color: white;
+  font-family: 'Nunito', Arial, sans-serif;
+  font-size: 16px;
+}
+
+
+#checkup-form input[type="radio"],
+#checkup-form input[type="checkbox"] {
+  accent-color: #79579a;
+  width: 17px;
+  height: 17px;
+  margin-right: 8px;
+}
+
+#checkup-form button[type="submit"] {
+  background-color: #79579a;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-family: 'Nunito', Arial, sans-serif;
+  font-weight: 800;
+  font-size: 17px;
+  box-shadow: 0 4px 12px rgba(90, 55, 120, 0.20);
+  transition: background-color 0.2s ease,
+              transform 0.2s ease;
+}
+
+#checkup-form button[type="submit"]:hover {
+  background-color: #5d407b;
+  transform: translateY(-2px);
+}
+
+
+#results {
+  background-color: #d9f3ea;
+  border-radius: 20px;
+  padding: 30px;
+  margin-top: 25px;
+  box-shadow: 0 5px 15px rgba(80, 55, 100, 0.08);
+}
+
+
+#form-errors {
+  background-color: #ffe9e9;
+  color: #762828;
+  border: 2px solid #c96a6a;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+
+#checkup-form input:focus-visible,
+#checkup-form select:focus-visible,
+#checkup-form button:focus-visible {
+  outline: 3px solid #285f58;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  #checkup-form {
+    padding: 18px;
+  }
+
+  #checkup-form fieldset {
+    padding: 15px;
+  }
+
+  #checkup-form legend {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #checkup-form button[type="submit"] {
+    transition: none;
+  }
+
+  #checkup-form button[type="submit"]:hover {
+    transform: none;
+  }
+}
+
+
+.background-page main section {
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(80, 55, 100, 0.08);
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.background-page main section:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(80, 55, 100, 0.13);
+}
+
+.background-page main section:first-child {
+  text-align: center;
+}
+
+.background-page main section:not(:first-child) {
+  text-align: left;
+}
+
+.background-page main section h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.background-page main li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+button.toggle {
+  font-family: 'Nunito', Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 12px 20px;
+  border: 2px solid #c8b8d8;
+  border-radius: 12px;
+  transition: background-color 0.2s ease;
+}
+
+button.toggle:hover {
   background-color: #eadcf7;
 }
 
-main > section:nth-child(2) {
-  background-color: #f9deeb;
+button.toggle:focus-visible {
+  outline: 3px solid #285f58;
+  outline-offset: 3px;
 }
 
-main > section:nth-child(3) {
-  background-color: #d9f3ea;
+@media (max-width: 600px) {
+  .background-page main section {
+    padding: 20px;
+    border-radius: 16px;
+  }
 }
 
-main img {
-  width: 250px;
-  max-width: 100%;
-  height: auto;
-  border-radius: 15px;
-}
+@media (prefers-reduced-motion: reduce) {
+  .background-page main section,
+  button.toggle {
+    transition: none;
+  }
 
-main a[href="quiz.html"] {
-  display: inline-block;
-  background-color: #79579a;
-  color: white;
-  padding: 12px 25px;
-  border-radius: 25px;
-  text-decoration: none;
+  .background-page main section:hover {
+    transform: none;
+  }
 }
