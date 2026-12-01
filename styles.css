@@ -1,21 +1,254 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #faf8fc;
+  color: #353044;
+  line-height: 1.6;
+}
+
 header {
+  background-color: white;
+  padding: 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 16px;
+  border-bottom: 1px solid #e5ddec;
+}
+
+header a {
+  color: #694b87;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 nav ul {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 20px;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a:hover {
+  text-decoration: underline;
 }
 
 main {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #59416f;
+  font-size: 36px;
+}
+
+h2 {
+  color: #60477a;
+}
+
+footer {
+  background-color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  color: #777;
+  border-top: 1px solid #e5ddec;
+}
+
+.home-page main {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  align-items: center;
+  gap: 30px;
+}
+
+.home-page main section {
+  width: 80%;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  border: 2px solid #e5ddec;
+}
+
+.home-page main section:nth-child(1) {
+  background-color: #eadcf7;
+}
+
+.home-page main section:nth-child(2) {
+  background-color: #f9deeb;
+}
+
+.home-page main section:nth-child(3) {
+  background-color: #d9f3ea;
+}
+
+.home-page main img {
+  width: 250px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.home-page main a[href="quiz.html"] {
+  display: inline-block;
+  background-color: #79579a;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.home-page main a[href="quiz.html"]:hover {
+  background-color: #5d407b;
+}
+
+.home-page ol {
+  display: inline-block;
+  text-align: left;
+}
+
+.quiz-page main section:first-child {
+  background-color: #eadcf7;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+#progress-text {
+  background-color: #f9deeb;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+#checkup-form {
+  background-color: white;
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid #e5ddec;
+}
+
+fieldset {
+  background-color: #fcfaff;
+  border: 2px solid #eadcf7;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+legend {
+  color: #60477a;
+  font-weight: bold;
+}
+
+fieldset div {
+  margin: 10px 0;
+}
+
+input[type="text"],
+select {
+  padding: 10px;
+  border: 1px solid #c8b8d8;
+  border-radius: 8px;
+  max-width: 100%;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #79579a;
+}
+
+button[type="submit"] {
+  background-color: #79579a;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button[type="submit"]:hover {
+  background-color: #5d407b;
+}
+
+#form-errors {
+  background-color: #ffe9e9;
+  border: 1px solid #e7aaaa;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+#results {
+  background-color: #d9f3ea;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+#results-tips li {
+  background-color: white;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.background-page main section:first-child {
+  background-color: #eadcf7;
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+.background-page main section {
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: 2px solid #e5ddec;
+}
+
+.background-page main section:nth-child(2) {
+  border-left: 8px solid #c5a0df;
+}
+
+.background-page main section:nth-child(3) {
+  border-left: 8px solid #eaaac7;
+}
+
+.background-page main section:nth-child(4) {
+  border-left: 8px solid #a2d9ca;
+}
+
+.background-page main section:nth-child(5) {
+  border-left: 8px solid #efbca5;
+}
+
+.background-page main section:nth-child(6) {
+  border-left: 8px solid #b9afe6;
+}
+
+.background-page main section:nth-child(7) {
+  border-left: 8px solid #e9cd94;
+}
+
+button.toggle {
+  background-color: white;
+  color: #60477a;
+  padding: 12px;
+  border: 1px solid #c8b8d8;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
 .skip-link {
@@ -26,7 +259,27 @@ main {
 .skip-link:focus {
   position: static;
   display: inline-block;
-  padding: 0.5rem 1rem;
-  background: #fff;
-  color: #0000ee;
+  padding: 10px;
+  background-color: white;
+  color: #60477a;
+}
+
+[hidden] {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-page main section {
+    width: 85%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
 }
